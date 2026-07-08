@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>DietApp</title>
+
+    <!-- PWA -->
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#4CAF50">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>DietApp</h1>
+        <p>Controle de calorias e nutrientes</p>
+    </header>
+
+    <main>
+
+        <section id="resumo">
+            <h2>Resumo do Dia</h2>
+
+            <p>Calorias: <span id="calorias">0</span> kcal</p>
+
+            <p>Proteínas: <span id="proteinas">0</span> g</p>
+
+            <p>Carboidratos: <span id="carboidratos">0</span> g</p>
+
+            <p>Gorduras: <span id="gorduras">0</span> g</p>
+
+        </section>
+
+        <hr>
+
+        <section id="cadastro">
+
+            <h2>Adicionar alimento</h2>
+
+            <input
+                type="text"
+                id="nome"
+                placeholder="Nome do alimento">
+
+            <input
+                type="number"
+                id="quantidade"
+                placeholder="Quantidade (g)">
+
+            <button id="adicionar">
+                Adicionar
+            </button>
+
+        </section>
+
+        <hr>
+
+        <section>
+
+            <h2>Alimentos registrados</h2>
+
+            <ul id="lista-alimentos">
+
+            </ul>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
